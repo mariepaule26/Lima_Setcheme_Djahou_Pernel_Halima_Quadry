@@ -1,13 +1,13 @@
 # Lima_Setcheme_Djahou_Pernel_Halima_Quadry
 Projet Java : Organisation des chambres pour un voyage de groupe
 
-## Équipe du groupe
+## Membres du groupe
 
 - LIMA SETCHEME
 - DJAHOU PERNEL
 - HALIMA QUADRY
 
-## Présentation
+## Présentation 
 
 Le programme organise l'affectation de chambres à un groupe. Chaque personne classe toutes les chambres par ordre de préférence et certaines paires de personnes entretiennent une relation d'antipathie. Une personne est jalouse lorsqu'au moins une personne qu'elle déteste reçoit une chambre qu'elle préfère à la sienne. Le coût d'une affectation est le nombre de personnes jalouses, chaque personne étant comptée une seule fois.
 
