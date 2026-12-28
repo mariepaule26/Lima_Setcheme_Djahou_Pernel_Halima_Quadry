@@ -48,27 +48,52 @@ Une relation `deteste(Alice,Bob).` est symétrique. Chaque personne doit avoir e
 ## Organisation du code
 
 ```text
-PAA_Projet_Partie2/
-├── .classpath
-├── .project
-├── .settings/
-├── README.md
-├── exemples/
-│   └── groupe-exemple.txt
+NomsDuGroupe_Projet_PAA/
+├── README.md                          
 ├── src/
-│   ├── module-info.java
-│   └── projet_PT1/
-│       ├── Personne.java
-│       ├── Groupe.java
-│       ├── Affectation.java
-│       ├── Main.java
-│       ├── ErreurFichierException.java
-│       ├── ParseurGroupe.java
-│       ├── RechercheSolution.java
-│       └── Sauvegarde.java
-└── tests/
-    ├── TestsProjet.java
-    └── TestsPartie2.java
+│   ├── app/
+│   │   ├── Main.java                  
+│   │   └── MainGraphique.java         
+│   ├── modele/
+│   │   ├── Chambre.java               
+│   │   ├── Personne.java              
+│   │   ├── Groupe.java                
+│   │   └── Affectation.java           
+│   ├── algorithme/
+│   │   ├── Solveur.java               
+│   │   ├── AlgoNaif.java              
+│   │   ├── AlgoAmeliore.java          
+│   │   └── AlgoExact.java             
+│   ├── fichier/
+│   │   ├── FormatFichierException.java  
+│   │   ├── LecteurFichier.java          
+│   │   └── SauvegardeFichier.java       
+│   └── ui/
+│       ├── Saisie.java                
+│       ├── Affichage.java             
+│       ├── MenuManuel.java            
+│       ├── MenuFichier.java           
+│       └── gui/
+│           ├── FenetrePrincipale.java   
+│           └── PanneauAffectation.java  
+├── test/
+│   ├── modele/
+│   │   ├── Exemples.java              
+│   │   ├── PersonneTest.java          
+│   │   ├── GroupeTest.java            
+│   │   └── AffectationTest.java       
+│   ├── algorithme/
+│   │   ├── AlgoNaifTest.java          
+│   │   ├── AlgoAmelioreTest.java      
+│   │   └── AlgoExactTest.java         
+│   ├── fichier/
+│   │   ├── LecteurFichierTest.java    
+│   │   └── SauvegardeFichierTest.java 
+│   └── ui/
+│       └── SaisieTest.java            
+└── exemples/
+    ├── valides/                       
+    └── erreurs/                       
 ```
 
 - `Personne` stocke l'identifiant et le classement des chambres.
