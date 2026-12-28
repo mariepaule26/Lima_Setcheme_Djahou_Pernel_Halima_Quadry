@@ -4,7 +4,7 @@ Projet Java : Organisation des chambres pour un voyage de groupe
 ## Membres du groupe
 
 - LIMA SETCHEME
-- DJAHOU PERNEL
+- TINMITONDE PERNEL
 - HALIMA QUADRY
 
 ## Présentation 
